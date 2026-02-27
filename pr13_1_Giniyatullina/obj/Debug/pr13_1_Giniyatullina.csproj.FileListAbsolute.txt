@@ -1,0 +1,15 @@
+C:\Users\305-4\Desktop\Гиниятуллина Залина ПР-21\pr13_1_Giniyatullina\bin\Debug\pr13_1_Giniyatullina.exe.config
+C:\Users\305-4\Desktop\Гиниятуллина Залина ПР-21\pr13_1_Giniyatullina\bin\Debug\pr13_1_Giniyatullina.exe
+C:\Users\305-4\Desktop\Гиниятуллина Залина ПР-21\pr13_1_Giniyatullina\bin\Debug\pr13_1_Giniyatullina.pdb
+C:\Users\305-4\Desktop\Гиниятуллина Залина ПР-21\pr13_1_Giniyatullina\obj\Debug\pr13_1_Giniyatullina.csproj.AssemblyReference.cache
+C:\Users\305-4\Desktop\Гиниятуллина Залина ПР-21\pr13_1_Giniyatullina\obj\Debug\pr13_1_Giniyatullina.csproj.CoreCompileInputs.cache
+C:\Users\305-4\Desktop\Гиниятуллина Залина ПР-21\pr13_1_Giniyatullina\obj\Debug\pr13_1_Giniyatullina.exe
+C:\Users\305-4\Desktop\Гиниятуллина Залина ПР-21\pr13_1_Giniyatullina\obj\Debug\pr13_1_Giniyatullina.pdb
+C:\Users\79678\Desktop\pr13_1_Giniyatullina\pr13_1_Giniyatullina\bin\Debug\pr13_1_Giniyatullina.exe.config
+C:\Users\79678\Desktop\pr13_1_Giniyatullina\pr13_1_Giniyatullina\bin\Debug\pr13_1_Giniyatullina.exe
+C:\Users\79678\Desktop\pr13_1_Giniyatullina\pr13_1_Giniyatullina\bin\Debug\pr13_1_Giniyatullina.pdb
+C:\Users\79678\Desktop\pr13_1_Giniyatullina\pr13_1_Giniyatullina\obj\Debug\pr13_1_Giniyatullina.csproj.AssemblyReference.cache
+C:\Users\79678\Desktop\pr13_1_Giniyatullina\pr13_1_Giniyatullina\obj\Debug\pr13_1_Giniyatullina.exe.config
+C:\Users\79678\Desktop\pr13_1_Giniyatullina\pr13_1_Giniyatullina\obj\Debug\pr13_1_Giniyatullina.csproj.CoreCompileInputs.cache
+C:\Users\79678\Desktop\pr13_1_Giniyatullina\pr13_1_Giniyatullina\obj\Debug\pr13_1_Giniyatullina.exe
+C:\Users\79678\Desktop\pr13_1_Giniyatullina\pr13_1_Giniyatullina\obj\Debug\pr13_1_Giniyatullina.pdb
